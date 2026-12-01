@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@plugin "daisyui";
+@theme {
+    --font-dm: "DM Sans";
+    --font-figtree: "Figtree";
+}
